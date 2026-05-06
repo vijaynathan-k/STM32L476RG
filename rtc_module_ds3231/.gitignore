@@ -1,0 +1,40 @@
+# --- STM32CubeIDE / Eclipse Build Artifacts ---
+Debug/
+Release/
+bin/
+obj/
+
+# --- Project-specific local settings (Absolute paths) ---
+.metadata/
+.recommenders/
+RemoteSystemsTempFiles/
+.externalToolBuilders/
+
+# --- User-specific Eclipse settings ---
+# Note: We KEEP the .settings folder, but ignore specific local user prefs if they exist
+.settings/org.eclipse.cdt.make.core.prefs
+.settings/org.eclipse.core.resources.prefs
+
+# --- Compiler & Linker outputs ---
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.o
+*.d
+*.su
+
+# --- Backup and Temporary files ---
+*.bak
+*~
+*.log
+.DS_Store
+Thumbs.db
+
+# --- KEEP these for "No Reconfig" portability ---
+!.project
+!.cproject
+!.settings/
+!.ioc
+!mxproject
